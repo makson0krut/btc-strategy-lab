@@ -1,0 +1,5 @@
+pandas>=2.2
+numpy>=1.26
+ccxt>=4.3          # only needed for downloading real data / paper / live
+pyyaml>=6.0        # optional: if you move config to YAML
+pyarrow>=15.0      # parquet cache

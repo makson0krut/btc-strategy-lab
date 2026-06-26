@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Market-data cache & run artifacts (do NOT commit data or outputs)
+.cache/
+*.parquet
+backtest_trades.csv
+backtest_equity.csv
+walkforward_windows.csv
+
+# Secrets / credentials — never commit these
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
